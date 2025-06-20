@@ -1,0 +1,1 @@
+Always write clean, readable code with meaningful variable names to improve maintainability.
